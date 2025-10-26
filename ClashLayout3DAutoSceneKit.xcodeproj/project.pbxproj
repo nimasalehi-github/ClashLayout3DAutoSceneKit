@@ -14,6 +14,18 @@
 		F9571ED22EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571ED12EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift */; };
 		F9571EDC2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EDB2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift */; };
 		F9571EDE2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EDD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift */; };
+		F9571EEC2EAE764500D9896D /* SceneKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EEB2EAE764500D9896D /* SceneKitView.swift */; };
+		F9571EED2EAE764500D9896D /* SceneKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EEB2EAE764500D9896D /* SceneKitView.swift */; };
+		F9571EEE2EAE764500D9896D /* SceneKitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EEB2EAE764500D9896D /* SceneKitView.swift */; };
+		F9571EF12EAE768A00D9896D /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF02EAE768A00D9896D /* GameEngine.swift */; };
+		F9571EF22EAE768A00D9896D /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF02EAE768A00D9896D /* GameEngine.swift */; };
+		F9571EF32EAE768A00D9896D /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF02EAE768A00D9896D /* GameEngine.swift */; };
+		F9571EF62EAE76C500D9896D /* Node.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF52EAE76C500D9896D /* Node.swift */; };
+		F9571EF72EAE76C500D9896D /* Node.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF52EAE76C500D9896D /* Node.swift */; };
+		F9571EF82EAE76C500D9896D /* Node.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF52EAE76C500D9896D /* Node.swift */; };
+		F9571EFA2EAE76E900D9896D /* NodeType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF92EAE76E900D9896D /* NodeType.swift */; };
+		F9571EFB2EAE76E900D9896D /* NodeType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF92EAE76E900D9896D /* NodeType.swift */; };
+		F9571EFC2EAE76E900D9896D /* NodeType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EF92EAE76E900D9896D /* NodeType.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +56,10 @@
 		F9571ED72EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClashLayout3DAutoSceneKitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		F9571EDB2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashLayout3DAutoSceneKitUITests.swift; sourceTree = "<group>"; };
 		F9571EDD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashLayout3DAutoSceneKitUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F9571EEB2EAE764500D9896D /* SceneKitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneKitView.swift; sourceTree = "<group>"; };
+		F9571EF02EAE768A00D9896D /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
+		F9571EF52EAE76C500D9896D /* Node.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Node.swift; sourceTree = "<group>"; };
+		F9571EF92EAE76E900D9896D /* NodeType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeType.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -94,6 +110,9 @@
 		F9571EBF2EAE754300D9896D /* ClashLayout3DAutoSceneKit */ = {
 			isa = PBXGroup;
 			children = (
+				F9571EF42EAE76A300D9896D /* Models */,
+				F9571EEF2EAE766700D9896D /* Engine */,
+				F9571EEA2EAE761C00D9896D /* Views */,
 				F9571EC02EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift */,
 				F9571EC22EAE754300D9896D /* ContentView.swift */,
 				F9571EC42EAE754B00D9896D /* Assets.xcassets */,
@@ -125,6 +144,31 @@
 				F9571EDD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift */,
 			);
 			path = ClashLayout3DAutoSceneKitUITests;
+			sourceTree = "<group>";
+		};
+		F9571EEA2EAE761C00D9896D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EEB2EAE764500D9896D /* SceneKitView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F9571EEF2EAE766700D9896D /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EF02EAE768A00D9896D /* GameEngine.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		F9571EF42EAE76A300D9896D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EF52EAE76C500D9896D /* Node.swift */,
+				F9571EF92EAE76E900D9896D /* NodeType.swift */,
+			);
+			path = Models;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -258,7 +302,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				F9571EC32EAE754300D9896D /* ContentView.swift in Sources */,
+				F9571EF62EAE76C500D9896D /* Node.swift in Sources */,
 				F9571EC12EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift in Sources */,
+				F9571EFA2EAE76E900D9896D /* NodeType.swift in Sources */,
+				F9571EEC2EAE764500D9896D /* SceneKitView.swift in Sources */,
+				F9571EF12EAE768A00D9896D /* GameEngine.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -266,7 +314,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F9571EED2EAE764500D9896D /* SceneKitView.swift in Sources */,
+				F9571EF22EAE768A00D9896D /* GameEngine.swift in Sources */,
 				F9571ED22EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift in Sources */,
+				F9571EFB2EAE76E900D9896D /* NodeType.swift in Sources */,
+				F9571EF72EAE76C500D9896D /* Node.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -275,7 +327,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				F9571EDE2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift in Sources */,
+				F9571EF82EAE76C500D9896D /* Node.swift in Sources */,
 				F9571EDC2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift in Sources */,
+				F9571EFC2EAE76E900D9896D /* NodeType.swift in Sources */,
+				F9571EEE2EAE764500D9896D /* SceneKitView.swift in Sources */,
+				F9571EF32EAE768A00D9896D /* GameEngine.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
