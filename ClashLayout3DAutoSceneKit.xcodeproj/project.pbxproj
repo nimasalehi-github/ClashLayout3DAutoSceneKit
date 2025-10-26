@@ -1,0 +1,588 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F9571EC12EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EC02EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift */; };
+		F9571EC32EAE754300D9896D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EC22EAE754300D9896D /* ContentView.swift */; };
+		F9571EC52EAE754B00D9896D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F9571EC42EAE754B00D9896D /* Assets.xcassets */; };
+		F9571EC82EAE754B00D9896D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F9571EC72EAE754B00D9896D /* Preview Assets.xcassets */; };
+		F9571ED22EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571ED12EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift */; };
+		F9571EDC2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EDB2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift */; };
+		F9571EDE2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9571EDD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F9571ECE2EAE754B00D9896D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F9571EB52EAE754200D9896D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9571EBC2EAE754300D9896D;
+			remoteInfo = ClashLayout3DAutoSceneKit;
+		};
+		F9571ED82EAE754B00D9896D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F9571EB52EAE754200D9896D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F9571EBC2EAE754300D9896D;
+			remoteInfo = ClashLayout3DAutoSceneKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F9571EBD2EAE754300D9896D /* ClashLayout3DAutoSceneKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClashLayout3DAutoSceneKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9571EC02EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashLayout3DAutoSceneKitApp.swift; sourceTree = "<group>"; };
+		F9571EC22EAE754300D9896D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F9571EC42EAE754B00D9896D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F9571EC72EAE754B00D9896D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F9571ECD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClashLayout3DAutoSceneKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9571ED12EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashLayout3DAutoSceneKitTests.swift; sourceTree = "<group>"; };
+		F9571ED72EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClashLayout3DAutoSceneKitUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F9571EDB2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashLayout3DAutoSceneKitUITests.swift; sourceTree = "<group>"; };
+		F9571EDD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClashLayout3DAutoSceneKitUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F9571EBA2EAE754300D9896D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9571ECA2EAE754B00D9896D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9571ED42EAE754B00D9896D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F9571EB42EAE754200D9896D = {
+			isa = PBXGroup;
+			children = (
+				F9571EBF2EAE754300D9896D /* ClashLayout3DAutoSceneKit */,
+				F9571ED02EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests */,
+				F9571EDA2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests */,
+				F9571EBE2EAE754300D9896D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F9571EBE2EAE754300D9896D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EBD2EAE754300D9896D /* ClashLayout3DAutoSceneKit.app */,
+				F9571ECD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.xctest */,
+				F9571ED72EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F9571EBF2EAE754300D9896D /* ClashLayout3DAutoSceneKit */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EC02EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift */,
+				F9571EC22EAE754300D9896D /* ContentView.swift */,
+				F9571EC42EAE754B00D9896D /* Assets.xcassets */,
+				F9571EC62EAE754B00D9896D /* Preview Content */,
+			);
+			path = ClashLayout3DAutoSceneKit;
+			sourceTree = "<group>";
+		};
+		F9571EC62EAE754B00D9896D /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EC72EAE754B00D9896D /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F9571ED02EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				F9571ED12EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift */,
+			);
+			path = ClashLayout3DAutoSceneKitTests;
+			sourceTree = "<group>";
+		};
+		F9571EDA2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F9571EDB2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift */,
+				F9571EDD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift */,
+			);
+			path = ClashLayout3DAutoSceneKitUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F9571EBC2EAE754300D9896D /* ClashLayout3DAutoSceneKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9571EE12EAE754B00D9896D /* Build configuration list for PBXNativeTarget "ClashLayout3DAutoSceneKit" */;
+			buildPhases = (
+				F9571EB92EAE754300D9896D /* Sources */,
+				F9571EBA2EAE754300D9896D /* Frameworks */,
+				F9571EBB2EAE754300D9896D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClashLayout3DAutoSceneKit;
+			productName = ClashLayout3DAutoSceneKit;
+			productReference = F9571EBD2EAE754300D9896D /* ClashLayout3DAutoSceneKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F9571ECC2EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9571EE42EAE754B00D9896D /* Build configuration list for PBXNativeTarget "ClashLayout3DAutoSceneKitTests" */;
+			buildPhases = (
+				F9571EC92EAE754B00D9896D /* Sources */,
+				F9571ECA2EAE754B00D9896D /* Frameworks */,
+				F9571ECB2EAE754B00D9896D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9571ECF2EAE754B00D9896D /* PBXTargetDependency */,
+			);
+			name = ClashLayout3DAutoSceneKitTests;
+			productName = ClashLayout3DAutoSceneKitTests;
+			productReference = F9571ECD2EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F9571ED62EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9571EE72EAE754B00D9896D /* Build configuration list for PBXNativeTarget "ClashLayout3DAutoSceneKitUITests" */;
+			buildPhases = (
+				F9571ED32EAE754B00D9896D /* Sources */,
+				F9571ED42EAE754B00D9896D /* Frameworks */,
+				F9571ED52EAE754B00D9896D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F9571ED92EAE754B00D9896D /* PBXTargetDependency */,
+			);
+			name = ClashLayout3DAutoSceneKitUITests;
+			productName = ClashLayout3DAutoSceneKitUITests;
+			productReference = F9571ED72EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F9571EB52EAE754200D9896D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					F9571EBC2EAE754300D9896D = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					F9571ECC2EAE754B00D9896D = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = F9571EBC2EAE754300D9896D;
+					};
+					F9571ED62EAE754B00D9896D = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = F9571EBC2EAE754300D9896D;
+					};
+				};
+			};
+			buildConfigurationList = F9571EB82EAE754200D9896D /* Build configuration list for PBXProject "ClashLayout3DAutoSceneKit" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F9571EB42EAE754200D9896D;
+			productRefGroup = F9571EBE2EAE754300D9896D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F9571EBC2EAE754300D9896D /* ClashLayout3DAutoSceneKit */,
+				F9571ECC2EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests */,
+				F9571ED62EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F9571EBB2EAE754300D9896D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9571EC82EAE754B00D9896D /* Preview Assets.xcassets in Resources */,
+				F9571EC52EAE754B00D9896D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9571ECB2EAE754B00D9896D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9571ED52EAE754B00D9896D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F9571EB92EAE754300D9896D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9571EC32EAE754300D9896D /* ContentView.swift in Sources */,
+				F9571EC12EAE754300D9896D /* ClashLayout3DAutoSceneKitApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9571EC92EAE754B00D9896D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9571ED22EAE754B00D9896D /* ClashLayout3DAutoSceneKitTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9571ED32EAE754B00D9896D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9571EDE2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITestsLaunchTests.swift in Sources */,
+				F9571EDC2EAE754B00D9896D /* ClashLayout3DAutoSceneKitUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F9571ECF2EAE754B00D9896D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9571EBC2EAE754300D9896D /* ClashLayout3DAutoSceneKit */;
+			targetProxy = F9571ECE2EAE754B00D9896D /* PBXContainerItemProxy */;
+		};
+		F9571ED92EAE754B00D9896D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F9571EBC2EAE754300D9896D /* ClashLayout3DAutoSceneKit */;
+			targetProxy = F9571ED82EAE754B00D9896D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F9571EDF2EAE754B00D9896D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F9571EE02EAE754B00D9896D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F9571EE22EAE754B00D9896D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ClashLayout3DAutoSceneKit/Preview Content\"";
+				DEVELOPMENT_TEAM = T987R78467;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.ClashLayout3DAutoSceneKit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F9571EE32EAE754B00D9896D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ClashLayout3DAutoSceneKit/Preview Content\"";
+				DEVELOPMENT_TEAM = T987R78467;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.ClashLayout3DAutoSceneKit;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F9571EE52EAE754B00D9896D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T987R78467;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.ClashLayout3DAutoSceneKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClashLayout3DAutoSceneKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClashLayout3DAutoSceneKit";
+			};
+			name = Debug;
+		};
+		F9571EE62EAE754B00D9896D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T987R78467;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.ClashLayout3DAutoSceneKitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ClashLayout3DAutoSceneKit.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ClashLayout3DAutoSceneKit";
+			};
+			name = Release;
+		};
+		F9571EE82EAE754B00D9896D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T987R78467;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.ClashLayout3DAutoSceneKitUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ClashLayout3DAutoSceneKit;
+			};
+			name = Debug;
+		};
+		F9571EE92EAE754B00D9896D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T987R78467;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.test.ClashLayout3DAutoSceneKitUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ClashLayout3DAutoSceneKit;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F9571EB82EAE754200D9896D /* Build configuration list for PBXProject "ClashLayout3DAutoSceneKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9571EDF2EAE754B00D9896D /* Debug */,
+				F9571EE02EAE754B00D9896D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9571EE12EAE754B00D9896D /* Build configuration list for PBXNativeTarget "ClashLayout3DAutoSceneKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9571EE22EAE754B00D9896D /* Debug */,
+				F9571EE32EAE754B00D9896D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9571EE42EAE754B00D9896D /* Build configuration list for PBXNativeTarget "ClashLayout3DAutoSceneKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9571EE52EAE754B00D9896D /* Debug */,
+				F9571EE62EAE754B00D9896D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F9571EE72EAE754B00D9896D /* Build configuration list for PBXNativeTarget "ClashLayout3DAutoSceneKitUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9571EE82EAE754B00D9896D /* Debug */,
+				F9571EE92EAE754B00D9896D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F9571EB52EAE754200D9896D /* Project object */;
+}
